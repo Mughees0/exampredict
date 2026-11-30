@@ -1,0 +1,184 @@
+{
+    "evaluation_split": "test",
+    "test_records": 12000,
+    "metrics": {
+        "dummy": {
+            "mae": 9.589618351190477,
+            "rmse": 11.604503948677717,
+            "r2": -1.7886170362801934e-05,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "gpa_only": {
+            "mae": 3.2122191461636125,
+            "rmse": 4.196427421580962,
+            "r2": 0.8692282188357137,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "linear_regression": {
+            "mae": 3.21301347724176,
+            "rmse": 4.1971343160855135,
+            "r2": 0.8691841577188861,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "linear_without_gpa": {
+            "mae": 8.54924548464838,
+            "rmse": 10.448931914826016,
+            "r2": 0.18922862868899393,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 200
+        },
+        "random_forest": {
+            "mae": 3.2430858167894505,
+            "rmse": 4.178835078098621,
+            "r2": 0.8703223684964746,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "random_forest_without_gpa": {
+            "mae": 8.561166706824729,
+            "rmse": 10.4985196694751,
+            "r2": 0.18151497307105868,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        }
+    },
+    "bounded_metrics": {
+        "dummy": {
+            "mae": 9.589618351190477,
+            "rmse": 11.604503948677717,
+            "r2": -1.7886170362801934e-05,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "gpa_only": {
+            "mae": 3.2122191461636125,
+            "rmse": 4.196427421580962,
+            "r2": 0.8692282188357137,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "linear_regression": {
+            "mae": 3.21301347724176,
+            "rmse": 4.1971343160855135,
+            "r2": 0.8691841577188861,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "linear_without_gpa": {
+            "mae": 8.521039419522564,
+            "rmse": 10.438557551877393,
+            "r2": 0.19083780002594697,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "random_forest": {
+            "mae": 3.2430858167894505,
+            "rmse": 4.178835078098621,
+            "r2": 0.8703223684964746,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "random_forest_without_gpa": {
+            "mae": 8.561166706824729,
+            "rmse": 10.4985196694751,
+            "r2": 0.18151497307105868,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        }
+    },
+    "score_range_analysis": {
+        "dummy": {
+            "below_60": {
+                "records": 204,
+                "mae": 34.77655777310923
+            },
+            "60_to_79": {
+                "records": 2389,
+                "mae": 17.18946743257788
+            },
+            "80_to_100": {
+                "records": 9407,
+                "mae": 7.113358640601985
+            }
+        },
+        "gpa_only": {
+            "below_60": {
+                "records": 204,
+                "mae": 6.869118750952914
+            },
+            "60_to_79": {
+                "records": 2389,
+                "mae": 3.879424254781613
+            },
+            "80_to_100": {
+                "records": 9407,
+                "mae": 2.9634724124689793
+            }
+        },
+        "linear_regression": {
+            "below_60": {
+                "records": 204,
+                "mae": 6.859224123640803
+            },
+            "60_to_79": {
+                "records": 2389,
+                "mae": 3.8806690986549635
+            },
+            "80_to_100": {
+                "records": 9407,
+                "mae": 2.964384131922152
+            }
+        },
+        "linear_without_gpa": {
+            "below_60": {
+                "records": 204,
+                "mae": 26.615700815388067
+            },
+            "60_to_79": {
+                "records": 2389,
+                "mae": 14.086596035872597
+            },
+            "80_to_100": {
+                "records": 9407,
+                "mae": 6.751192188768124
+            }
+        },
+        "random_forest": {
+            "below_60": {
+                "records": 204,
+                "mae": 6.18055662099528
+            },
+            "60_to_79": {
+                "records": 2389,
+                "mae": 4.029008490075478
+            },
+            "80_to_100": {
+                "records": 9407,
+                "mae": 2.979791109599241
+            }
+        },
+        "random_forest_without_gpa": {
+            "below_60": {
+                "records": 204,
+                "mae": 25.982916133575323
+            },
+            "60_to_79": {
+                "records": 2389,
+                "mae": 14.429467915643235
+            },
+            "80_to_100": {
+                "records": 9407,
+                "mae": 6.693046320843593
+            }
+        }
+    },
+    "limitations": [
+        "The dataset contains synthetic student records.",
+        "Previous GPA may contain target leakage.",
+        "Academic risk is not a verified dropout outcome.",
+        "Predictions are educational estimates."
+    ]
+}
