@@ -234,3 +234,27 @@ The application is intended for local use and does
 not currently implement authentication or authorization.
 
 Use only trusted, locally generated Joblib model files.
+
+## Academic Early Warning Evaluation
+
+The early warning system was evaluated on 12,000
+reserved synthetic student records.
+
+| Metric | Linear Regression | Random Forest |
+|---|---:|---:|
+| High-risk precision | 75.00% | 67.32% |
+| High-risk recall | 42.65% | 50.49% |
+| High-risk F1 | 0.5438 | 0.5770 |
+| High-risk false-negative rate | 57.35% | 49.51% |
+| High/moderate risk recall | 84.50% | 83.38% |
+
+Only 1.7% of test records belonged to the high-risk
+category. Consequently, high overall accuracy does
+not establish reliable high-risk student detection.
+
+The results demonstrate the importance of evaluating
+precision, recall, class imbalance and potential
+target leakage alongside regression accuracy.
+
+The system remains an experimental educational
+research demonstration.
