@@ -1,0 +1,206 @@
+{
+    "evaluation_split": "validation",
+    "training_records": 56000,
+    "validation_records": 12000,
+    "models": {
+        "random_forest": {
+            "include_previous_gpa": true,
+            "best_parameters": {
+                "n_estimators": 100,
+                "max_depth": 10,
+                "min_samples_leaf": 5
+            },
+            "best_metrics": {
+                "mae": 3.2277256734410322,
+                "rmse": 4.173838264917598,
+                "r2": 0.8712628337350056,
+                "predictions_below_zero": 0,
+                "predictions_above_hundred": 0
+            },
+            "experiments": [
+                {
+                    "parameters": {
+                        "n_estimators": 50,
+                        "max_depth": 10,
+                        "min_samples_leaf": 5
+                    },
+                    "metrics": {
+                        "mae": 3.2282794321055164,
+                        "rmse": 4.176190067520602,
+                        "r2": 0.8711177156534018,
+                        "predictions_below_zero": 0,
+                        "predictions_above_hundred": 0
+                    }
+                },
+                {
+                    "parameters": {
+                        "n_estimators": 100,
+                        "max_depth": 10,
+                        "min_samples_leaf": 5
+                    },
+                    "metrics": {
+                        "mae": 3.2277256734410322,
+                        "rmse": 4.173838264917598,
+                        "r2": 0.8712628337350056,
+                        "predictions_below_zero": 0,
+                        "predictions_above_hundred": 0
+                    }
+                },
+                {
+                    "parameters": {
+                        "n_estimators": 100,
+                        "max_depth": 20,
+                        "min_samples_leaf": 5
+                    },
+                    "metrics": {
+                        "mae": 3.257062447455693,
+                        "rmse": 4.20598326052276,
+                        "r2": 0.8692722481601007,
+                        "predictions_below_zero": 0,
+                        "predictions_above_hundred": 0
+                    }
+                },
+                {
+                    "parameters": {
+                        "n_estimators": 100,
+                        "max_depth": 20,
+                        "min_samples_leaf": 1
+                    },
+                    "metrics": {
+                        "mae": 3.2771991742944726,
+                        "rmse": 4.221136844512351,
+                        "r2": 0.868328562714925,
+                        "predictions_below_zero": 0,
+                        "predictions_above_hundred": 0
+                    }
+                }
+            ],
+            "feature_importance": {
+                "numeric__previous_gpa": 0.9808871426583915,
+                "numeric__attendance_percentage": 0.002906197649052894,
+                "numeric__study_hours_per_day": 0.0024544842560972635,
+                "numeric__time_management_score": 0.0024297714532724784,
+                "numeric__screen_time": 0.0023860312367070527,
+                "numeric__stress_level": 0.0023505368970301844,
+                "numeric__sleep_hours": 0.0022391715513771842,
+                "numeric__exercise_frequency": 0.0010560685669095335,
+                "numeric__motivation_level": 0.0008274795027668716,
+                "numeric__exam_anxiety_score": 0.0002895075560454495,
+                "categorical__major_Psychology": 0.00018672332089363997,
+                "categorical__study_environment_Quiet Room": 0.00017023380943323105,
+                "categorical__study_environment_Cafe": 0.00016801343856223742,
+                "categorical__major_Business": 0.00015960738413314077,
+                "categorical__major_Biology": 0.00015806824833107535,
+                "categorical__study_environment_Dorm": 0.00015383409623070498,
+                "categorical__study_environment_Library": 0.00015305825328433057,
+                "categorical__major_Arts": 0.00013712744555350256,
+                "categorical__major_Engineering": 0.0001357158614572611,
+                "categorical__study_environment_Co-Learning Group": 0.00013100259525145174,
+                "categorical__part_time_job_Yes": 0.00012957765511826147,
+                "categorical__access_to_tutoring_No": 0.000126913861125959,
+                "categorical__access_to_tutoring_Yes": 0.00012613725273603866,
+                "categorical__major_Computer Science": 0.0001194833185939133,
+                "categorical__part_time_job_No": 0.00011811213164472368
+            }
+        },
+        "random_forest_without_gpa": {
+            "include_previous_gpa": false,
+            "best_parameters": {
+                "n_estimators": 100,
+                "max_depth": 10,
+                "min_samples_leaf": 5
+            },
+            "best_metrics": {
+                "mae": 8.591856993938485,
+                "rmse": 10.50384914284847,
+                "r2": 0.18467705543093282,
+                "predictions_below_zero": 0,
+                "predictions_above_hundred": 0
+            },
+            "experiments": [
+                {
+                    "parameters": {
+                        "n_estimators": 50,
+                        "max_depth": 10,
+                        "min_samples_leaf": 5
+                    },
+                    "metrics": {
+                        "mae": 8.599442265588532,
+                        "rmse": 10.516512152426444,
+                        "r2": 0.18271003068072478,
+                        "predictions_below_zero": 0,
+                        "predictions_above_hundred": 0
+                    }
+                },
+                {
+                    "parameters": {
+                        "n_estimators": 100,
+                        "max_depth": 10,
+                        "min_samples_leaf": 5
+                    },
+                    "metrics": {
+                        "mae": 8.591856993938485,
+                        "rmse": 10.50384914284847,
+                        "r2": 0.18467705543093282,
+                        "predictions_below_zero": 0,
+                        "predictions_above_hundred": 0
+                    }
+                },
+                {
+                    "parameters": {
+                        "n_estimators": 100,
+                        "max_depth": 20,
+                        "min_samples_leaf": 5
+                    },
+                    "metrics": {
+                        "mae": 8.614079897245484,
+                        "rmse": 10.546150043991927,
+                        "r2": 0.17809692631460405,
+                        "predictions_below_zero": 0,
+                        "predictions_above_hundred": 0
+                    }
+                },
+                {
+                    "parameters": {
+                        "n_estimators": 100,
+                        "max_depth": 20,
+                        "min_samples_leaf": 1
+                    },
+                    "metrics": {
+                        "mae": 8.67953651633649,
+                        "rmse": 10.598777082254355,
+                        "r2": 0.16987359411215497,
+                        "predictions_below_zero": 0,
+                        "predictions_above_hundred": 0
+                    }
+                }
+            ],
+            "feature_importance": {
+                "numeric__study_hours_per_day": 0.23716196461040256,
+                "numeric__motivation_level": 0.13045003327090515,
+                "numeric__stress_level": 0.10135446870042254,
+                "numeric__exam_anxiety_score": 0.08654262794876917,
+                "numeric__sleep_hours": 0.08074847693535986,
+                "categorical__study_environment_Dorm": 0.07886915019728755,
+                "numeric__attendance_percentage": 0.057927426912501835,
+                "numeric__screen_time": 0.047236871473780744,
+                "numeric__time_management_score": 0.04542248423831979,
+                "numeric__exercise_frequency": 0.04368687588154227,
+                "categorical__access_to_tutoring_No": 0.02434030104665543,
+                "categorical__access_to_tutoring_Yes": 0.02401050501100395,
+                "categorical__study_environment_Cafe": 0.009652398821202104,
+                "categorical__study_environment_Quiet Room": 0.005012441221086643,
+                "categorical__major_Psychology": 0.0035495389339791103,
+                "categorical__major_Biology": 0.0034522973613021705,
+                "categorical__major_Business": 0.0031367021164326924,
+                "categorical__major_Computer Science": 0.002995219768013282,
+                "categorical__major_Arts": 0.002982279448531039,
+                "categorical__major_Engineering": 0.002661034147024777,
+                "categorical__part_time_job_Yes": 0.002622450921338369,
+                "categorical__part_time_job_No": 0.002603558152388761,
+                "categorical__study_environment_Library": 0.0020034811272151777,
+                "categorical__study_environment_Co-Learning Group": 0.0015774117545350177
+            }
+        }
+    }
+}
