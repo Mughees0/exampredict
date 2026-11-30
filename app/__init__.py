@@ -1,4 +1,5 @@
 from pathlib import Path
+from app.web import web
 
 from flask import Flask
 
@@ -85,7 +86,9 @@ def create_app(config=None, prediction_engine=None):
 
     app.register_blueprint(api)
 
-    @app.get("/")
+    app.register_blueprint(web)
+
+    @app.get("/api/info")
     def home():
 
         return {

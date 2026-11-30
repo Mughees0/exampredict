@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+
+{% block title %}Overview | ExamPredict{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="eyebrow text-white">
+        MACHINE LEARNING · EDUCATIONAL ANALYTICS
+    </div>
+
+    <h1>Understand academic performance.</h1>
+
+    <p class="my-4">
+        Explore student performance using machine learning,
+        compare predictive models and identify opportunities
+        for academic support.
+    </p>
+
+    <a href="/prediction" class="btn btn-light me-2">
+        Start a prediction
+    </a>
+
+    <a href="/dashboard" class="btn btn-outline-light">
+        Explore analytics
+    </a>
+
+</section>
+
+<div class="row g-3 mb-4" id="home-stats">
+
+    <div class="col-sm-6 col-xl-3">
+        <div class="stat-card">
+            <div class="stat-label">Dataset records</div>
+            <div class="stat-value">80,000</div>
+            <small>Synthetic student records</small>
+        </div>
+    </div>
+
+    <div class="col-sm-6 col-xl-3">
+        <div class="stat-card">
+            <div class="stat-label">Test records</div>
+            <div class="stat-value" id="test-count">—</div>
+            <small>Reserved evaluation data</small>
+        </div>
+    </div>
+
+    <div class="col-sm-6 col-xl-3">
+        <div class="stat-card">
+            <div class="stat-label">Random Forest R²</div>
+            <div class="stat-value" id="forest-r2">—</div>
+            <small>Final test performance</small>
+        </div>
+    </div>
+
+    <div class="col-sm-6 col-xl-3">
+        <div class="stat-card">
+            <div class="stat-label">Linear Regression MAE</div>
+            <div class="stat-value" id="linear-mae">—</div>
+            <small>Average score error</small>
+        </div>
+    </div>
+
+</div>
+
+<div id="home-status" role="status"></div>
+
+<div class="row g-4">
+
+    <div class="col-lg-4">
+        <div class="panel">
+            <h4>Predict</h4>
+            <p class="text-secondary">
+                Estimate examination performance using
+                trained regression models.
+            </p>
+            <a href="/prediction">Make a prediction</a>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="panel">
+            <h4>Analyze</h4>
+            <p class="text-secondary">
+                Compare model accuracy and explore
+                historical predictions.
+            </p>
+            <a href="/dashboard">Open dashboard</a>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="panel">
+            <h4>Explore</h4>
+            <p class="text-secondary">
+                Investigate student attributes,
+                correlations and score distributions.
+            </p>
+            <a href="/dataset">Explore dataset</a>
+        </div>
+    </div>
+
+</div>
+
+<div class="notice mt-4">
+    This application uses synthetic data. Predictions
+    are experimental and must not be used as the sole
+    basis for decisions affecting real students.
+</div>
+
+{% endblock %}

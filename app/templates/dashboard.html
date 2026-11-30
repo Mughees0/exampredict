@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard | ExamPredict{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+    <div class="eyebrow">MODEL INTELLIGENCE</div>
+    <h1>Analytics dashboard</h1>
+    <p>Explore model performance and prediction history.</p>
+</div>
+
+<div id="dashboard-status" role="status"></div>
+
+<div class="row g-4 mb-4">
+
+    <div class="col-lg-6">
+        <div class="panel">
+            <h4>Model evaluation</h4>
+
+            <div class="table-responsive mt-4">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Model</th>
+                            <th>MAE</th>
+                            <th>RMSE</th>
+                            <th>R²</th>
+                        </tr>
+                    </thead>
+                    <tbody id="metrics-table"></tbody>
+                </table>
+            </div>
+
+            <small class="text-secondary">
+                Results from the reserved test dataset.
+            </small>
+        </div>
+    </div>
+
+    <div class="col-lg-6">
+        <div class="panel">
+            <h4>Prediction error comparison</h4>
+            <div class="chart-container">
+                <canvas id="metrics-chart"></canvas>
+            </div>
+            <small class="text-secondary">
+                Lower MAE and RMSE are better.
+            </small>
+        </div>
+    </div>
+
+</div>
+
+<div class="row g-4 mb-4">
+
+    {% for model, label in [
+        ('linear_regression', 'Linear Regression'),
+        ('random_forest', 'Random Forest')
+    ] %}
+
+    <div class="col-lg-6">
+        <div class="panel">
+
+            <h4>{{ label }}</h4>
+
+            <img class="report-image"
+                 src="{{ url_for('web.charts',
+                     group='evaluation',
+                     filename=model + '_predictions.png') }}"
+                 alt="{{ label }} actual versus predicted scores"
+                 loading="lazy">
+
+        </div>
+    </div>
+
+    {% endfor %}
+
+</div>
+
+<div class="panel mb-4">
+
+    <h4>Recent prediction scores</h4>
+
+    <div class="chart-container">
+        <canvas id="history-chart"></canvas>
+    </div>
+
+</div>
+
+<div class="panel">
+
+    <div class="d-flex justify-content-between
+                align-items-center mb-4">
+        <h4>Prediction history</h4>
+
+        <button id="refresh-history"
+                class="btn btn-outline-primary btn-sm">
+            Refresh
+        </button>
+    </div>
+
+    <div class="table-responsive">
+
+        <table class="table table-hover">
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Model</th>
+                    <th>Score</th>
+                    <th>Risk</th>
+                    <th>Comparison</th>
+                    <th>Created</th>
+                </tr>
+            </thead>
+
+            <tbody id="history-table"></tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<div class="notice mt-4">
+    High model accuracy on synthetic data does not
+    establish reliability for real-world academic
+    risk assessment.
+</div>
+
+{% endblock %}

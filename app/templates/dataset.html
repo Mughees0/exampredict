@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+
+{% block title %}Dataset | ExamPredict{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+    <div class="eyebrow">DATA EXPLORATION</div>
+    <h1>Dataset intelligence</h1>
+    <p>Explore the student habits and academic performance dataset.</p>
+</div>
+
+<div id="dataset-status" role="status"></div>
+
+<div class="row g-3 mb-4">
+
+    <div class="col-md-3">
+        <div class="stat-card">
+            <div class="stat-label">Training records</div>
+            <div class="stat-value" id="dataset-records">—</div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="stat-card">
+            <div class="stat-label">Attributes</div>
+            <div class="stat-value" id="dataset-attributes">—</div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="stat-card">
+            <div class="stat-label">Mean exam score</div>
+            <div class="stat-value" id="dataset-mean">—</div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="stat-card">
+            <div class="stat-label">Perfect scores</div>
+            <div class="stat-value" id="dataset-perfect">—</div>
+        </div>
+    </div>
+
+</div>
+
+<div class="panel mb-4">
+
+    <h4>Dataset preview</h4>
+
+    <div class="table-responsive mt-3">
+        <table class="table">
+            <thead id="dataset-head"></thead>
+            <tbody id="dataset-body"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<div class="panel mb-4">
+    <h4>Available attributes</h4>
+    <div id="attribute-list"
+         class="d-flex flex-wrap gap-2 mt-3"></div>
+</div>
+
+<div class="row g-4">
+
+    {% for filename, title in [
+        ('exam_score.png', 'Examination scores'),
+        ('study_hours_per_day.png', 'Study hours'),
+        ('attendance_percentage.png', 'Attendance'),
+        ('previous_gpa.png', 'Previous GPA'),
+        ('correlations.png', 'Feature correlations')
+    ] %}
+
+    <div class="{{ 'col-12' if filename == 'correlations.png'
+                  else 'col-lg-6' }}">
+
+        <div class="panel">
+
+            <h4>{{ title }}</h4>
+
+            <img class="report-image"
+                 src="{{ url_for('web.charts',
+                     group='eda',
+                     filename=filename) }}"
+                 alt="{{ title }}"
+                 loading="lazy">
+
+        </div>
+
+    </div>
+
+    {% endfor %}
+
+</div>
+
+<div class="notice mt-4">
+    Statistics and visualizations on this page are
+    based on the training split of the synthetic dataset.
+    Correlation does not establish causation.
+</div>
+
+{% endblock %}

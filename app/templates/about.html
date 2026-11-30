@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+
+{% block title %}About | ExamPredict{% endblock %}
+
+{% block content %}
+
+<div class="page-heading">
+    <div class="eyebrow">RESEARCH METHODOLOGY</div>
+    <h1>About ExamPredict</h1>
+    <p>Intelligent Student Performance Prediction and Early Warning System.</p>
+</div>
+
+<div class="panel mb-4">
+
+    <h4>Project objectives</h4>
+
+    <p>
+        ExamPredict investigates how machine learning
+        can estimate examination performance using
+        academic and lifestyle attributes.
+    </p>
+
+    <p>
+        The platform compares Linear Regression and
+        Random Forest Regression, generates rule-based
+        study suggestions and provides academic
+        analytics.
+    </p>
+
+</div>
+
+<div class="row g-4 mb-4">
+
+    <div class="col-lg-6">
+        <div class="panel">
+            <h4>Linear Regression</h4>
+            <p>
+                A statistical model that estimates
+                examination scores using weighted
+                numerical and encoded categorical features.
+            </p>
+        </div>
+    </div>
+
+    <div class="col-lg-6">
+        <div class="panel">
+            <h4>Random Forest</h4>
+            <p>
+                An ensemble of 100 decision trees.
+                The selected configuration uses a
+                maximum depth of 10 and a minimum
+                of five samples per leaf.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<div class="panel mb-4">
+
+    <h4>Research methodology</h4>
+
+    <table class="table mt-3">
+        <thead>
+            <tr>
+                <th>Dataset split</th>
+                <th>Proportion</th>
+                <th>Records</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Training</td><td>70%</td><td>56,000</td></tr>
+            <tr><td>Validation</td><td>15%</td><td>12,000</td></tr>
+            <tr><td>Testing</td><td>15%</td><td>12,000</td></tr>
+        </tbody>
+    </table>
+
+    <p>
+        Evaluation uses Mean Absolute Error, Root Mean
+        Squared Error and the coefficient of determination.
+    </p>
+
+</div>
+
+<div class="panel mb-4">
+
+    <h4>Scientific limitations</h4>
+
+    <ul>
+        <li>The dataset contains synthetic student records.</li>
+        <li>Previous GPA may contain target leakage.</li>
+        <li>Models perform considerably worse without GPA.</li>
+        <li>Lower-scoring students are underrepresented.</li>
+        <li>Risk categories use configurable score thresholds.</li>
+        <li>Recommendations are rule-based, not causal estimates.</li>
+        <li>Academic risk is not a verified dropout prediction.</li>
+        <li>The system is not validated for real-world student assessment.</li>
+    </ul>
+
+</div>
+
+<div class="panel">
+
+    <h4>Technology stack</h4>
+
+    <div class="d-flex flex-wrap gap-2">
+
+        {% for technology in [
+            'Python', 'Flask', 'SQLite', 'Scikit-learn',
+            'Pandas', 'NumPy', 'Joblib', 'Matplotlib',
+            'Bootstrap', 'JavaScript', 'Chart.js'
+        ] %}
+
+            <span class="badge text-bg-light border p-2">
+                {{ technology }}
+            </span>
+
+        {% endfor %}
+
+    </div>
+
+    <hr>
+
+    <a href="https://www.kaggle.com/datasets/aryan208/student-habits-and-academic-performance-dataset">
+        Original dataset source
+    </a>
+
+</div>
+
+{% endblock %}

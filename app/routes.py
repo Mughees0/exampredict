@@ -195,6 +195,11 @@ def dataset():
         nrows=5,
     )
 
+    attribute_names = pd.read_csv(
+    current_app.config["TRAIN_DATA_PATH"],
+    nrows=0,
+    ).columns.tolist()
+
     return jsonify({
         "synthetic": True,
         "source_split": "training",
@@ -204,6 +209,7 @@ def dataset():
         "preview": json.loads(
             preview.to_json(orient="records")
         ),
+        "attribute_names": attribute_names
     })
 
 
