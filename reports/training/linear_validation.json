@@ -1,0 +1,58 @@
+{
+    "evaluation_split": "validation",
+    "training_records": 56000,
+    "validation_records": 12000,
+    "metrics": {
+        "dummy": {
+            "mae": 9.653197145833333,
+            "rmse": 11.632982163525417,
+            "r2": -3.416445545378899e-05,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "gpa_only": {
+            "mae": 3.190852391128462,
+            "rmse": 4.187104164319871,
+            "r2": 0.8704431909025607,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "linear_regression": {
+            "mae": 3.1907847932350415,
+            "rmse": 4.187358604920605,
+            "r2": 0.8704274446910356,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 0
+        },
+        "linear_without_gpa": {
+            "mae": 8.593435508346818,
+            "rmse": 10.460898219248172,
+            "r2": 0.19133124015857994,
+            "predictions_below_zero": 0,
+            "predictions_above_hundred": 185
+        }
+    },
+    "linear_coefficients": {
+        "numeric__previous_gpa": 10.80384387143936,
+        "numeric__exam_anxiety_score": 0.08289737155952802,
+        "categorical__major_Psychology": 0.05988428688953526,
+        "categorical__major_Biology": -0.059655022894918926,
+        "numeric__motivation_level": 0.05441231960632637,
+        "categorical__major_Business": 0.03243677757499093,
+        "categorical__study_environment_Dorm": -0.03139313100324563,
+        "categorical__study_environment_Library": -0.028882301097917507,
+        "categorical__access_to_tutoring_Yes": 0.025837838550153747,
+        "categorical__major_Engineering": 0.012860716771688095,
+        "numeric__screen_time": 0.012330535623501575,
+        "numeric__study_hours_per_day": 0.011567330882211683,
+        "categorical__major_Computer Science": -0.011196939210123137,
+        "numeric__stress_level": 0.00843078002556212,
+        "numeric__attendance_percentage": 0.008358658381061734,
+        "numeric__sleep_hours": 0.0070446807241219605,
+        "numeric__time_management_score": -0.006628971565966197,
+        "numeric__exercise_frequency": -0.004938451205111346,
+        "categorical__study_environment_Quiet Room": 0.00238567784297643,
+        "categorical__study_environment_Co-Learning Group": 0.0004522242368017835,
+        "categorical__part_time_job_Yes": 0.0001043998220977729
+    }
+}
