@@ -25,3 +25,9 @@ data/processed/
 # Editors
 .vscode/
 .idea/
+
+# Local application state
+instance/
+*.db-journal
+*.db-wal
+*.db-shm
