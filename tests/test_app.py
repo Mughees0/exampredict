@@ -5,6 +5,23 @@ from app import create_app
 
 class TestApplication(unittest.TestCase):
 
+    def test_configurable_thresholds(self):
+
+        app = create_app({
+            "TESTING": True,
+            "RISK_HIGH_THRESHOLD": 50,
+            "RISK_LOW_THRESHOLD": 75,
+        })
+
+        client = app.test_client()
+
+        response = client.get("/api/features")
+
+        self.assertEqual(
+            response.json["risk_thresholds"],
+            {"high": 50, "low": 75},
+        )
+
     def setUp(self):
         self.app = create_app()
         self.app.config["TESTING"] = True

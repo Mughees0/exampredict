@@ -1,0 +1,99 @@
+{
+    "evaluation_split": "test",
+    "test_records": 12000,
+    "models": {
+        "linear_regression": {
+            "records": 12000,
+            "thresholds": {
+                "high": 60.0,
+                "low": 80.0
+            },
+            "high_risk": {
+                "true_positives": 87,
+                "false_positives": 29,
+                "true_negatives": 11767,
+                "false_negatives": 117,
+                "precision": 0.75,
+                "recall": 0.4264705882352941,
+                "false_negative_rate": 0.5735294117647058,
+                "f1": 0.54375,
+                "accuracy": 0.9878333333333333
+            },
+            "high_or_moderate_risk": {
+                "true_positives": 2191,
+                "false_positives": 421,
+                "true_negatives": 8986,
+                "false_negatives": 402,
+                "precision": 0.8388208269525268,
+                "recall": 0.8449672194369456,
+                "false_negative_rate": 0.1550327805630544,
+                "f1": 0.841882804995197,
+                "accuracy": 0.9314166666666667
+            },
+            "confusion_matrix": {
+                "High": {
+                    "High": 87,
+                    "Moderate": 116,
+                    "Low": 1
+                },
+                "Moderate": {
+                    "High": 29,
+                    "Moderate": 1959,
+                    "Low": 401
+                },
+                "Low": {
+                    "High": 0,
+                    "Moderate": 421,
+                    "Low": 8986
+                }
+            }
+        },
+        "random_forest": {
+            "records": 12000,
+            "thresholds": {
+                "high": 60.0,
+                "low": 80.0
+            },
+            "high_risk": {
+                "true_positives": 103,
+                "false_positives": 50,
+                "true_negatives": 11746,
+                "false_negatives": 101,
+                "precision": 0.673202614379085,
+                "recall": 0.5049019607843137,
+                "false_negative_rate": 0.4950980392156863,
+                "f1": 0.5770308123249299,
+                "accuracy": 0.9874166666666667
+            },
+            "high_or_moderate_risk": {
+                "true_positives": 2162,
+                "false_positives": 385,
+                "true_negatives": 9022,
+                "false_negatives": 431,
+                "precision": 0.8488417746368276,
+                "recall": 0.8337832626301581,
+                "false_negative_rate": 0.16621673736984188,
+                "f1": 0.8412451361867704,
+                "accuracy": 0.932
+            },
+            "confusion_matrix": {
+                "High": {
+                    "High": 103,
+                    "Moderate": 100,
+                    "Low": 1
+                },
+                "Moderate": {
+                    "High": 50,
+                    "Moderate": 1909,
+                    "Low": 430
+                },
+                "Low": {
+                    "High": 0,
+                    "Moderate": 385,
+                    "Low": 9022
+                }
+            }
+        }
+    },
+    "experimental": true
+}

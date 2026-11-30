@@ -55,6 +55,10 @@ def create_app(config=None, prediction_engine=None):
         "MAX_CONTENT_LENGTH": 16 * 1024,
     })
 
+    app.config.from_prefixed_env(
+        prefix="EXAMPREDICT"
+    )
+
     if config is not None:
         app.config.update(config)
 
@@ -93,7 +97,7 @@ def create_app(config=None, prediction_engine=None):
 
         return {
             "application": "ExamPredict",
-            "version": "0.1.0",
+            "version": "1.0.0",
             "status": "running",
         }
 
