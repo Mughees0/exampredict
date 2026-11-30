@@ -1,0 +1,132 @@
+{
+    "records": 56000,
+    "attributes": 31,
+    "exam_scores": {
+        "mean": 89.15891071428571,
+        "median": 93.0,
+        "minimum": 36.0,
+        "maximum": 100.0,
+        "standard_deviation": 11.579815371151527,
+        "perfect_scores": 14460,
+        "perfect_score_percentage": 25.821428571428573
+    },
+    "correlations": {
+        "previous_gpa": 0.9330627876444334,
+        "motivation_level": 0.2528589266788115,
+        "study_hours_per_day": 0.24112519952010822,
+        "exam_anxiety_score": -0.23705273473992663,
+        "screen_time": 0.16841143211683846,
+        "stress_level": -0.11980275935034852,
+        "sleep_hours": 0.096051023361933,
+        "exercise_frequency": 0.08689172759439862,
+        "social_media_hours": -0.009527152156509087,
+        "mental_health_rating": 0.008184172597131837,
+        "parental_support_level": -0.006055035031902637,
+        "time_management_score": 0.005484655444480004,
+        "attendance_percentage": 0.003149504381610679,
+        "semester": 0.0026020464673567807,
+        "netflix_hours": 0.0018589519478775308,
+        "social_activity": 0.001129386852312507,
+        "age": 6.687958024052482e-06
+    },
+    "categorical_analysis": {
+        "major": [
+            {
+                "major": "Arts",
+                "count": 9435,
+                "mean": 88.763,
+                "median": 93.0
+            },
+            {
+                "major": "Biology",
+                "count": 9254,
+                "mean": 88.859,
+                "median": 93.0
+            },
+            {
+                "major": "Business",
+                "count": 9322,
+                "mean": 89.004,
+                "median": 93.0
+            },
+            {
+                "major": "Computer Science",
+                "count": 9299,
+                "mean": 90.323,
+                "median": 94.0
+            },
+            {
+                "major": "Engineering",
+                "count": 9211,
+                "mean": 89.141,
+                "median": 93.0
+            },
+            {
+                "major": "Psychology",
+                "count": 9479,
+                "mean": 88.874,
+                "median": 93.0
+            }
+        ],
+        "part_time_job": [
+            {
+                "part_time_job": "No",
+                "count": 28173,
+                "mean": 89.179,
+                "median": 93.0
+            },
+            {
+                "part_time_job": "Yes",
+                "count": 27827,
+                "mean": 89.139,
+                "median": 93.0
+            }
+        ],
+        "study_environment": [
+            {
+                "study_environment": "Cafe",
+                "count": 11244,
+                "mean": 88.663,
+                "median": 93.0
+            },
+            {
+                "study_environment": "Co-Learning Group",
+                "count": 11102,
+                "mean": 90.211,
+                "median": 94.0
+            },
+            {
+                "study_environment": "Dorm",
+                "count": 11367,
+                "mean": 85.715,
+                "median": 89.0
+            },
+            {
+                "study_environment": "Library",
+                "count": 11060,
+                "mean": 90.032,
+                "median": 94.0
+            },
+            {
+                "study_environment": "Quiet Room",
+                "count": 11227,
+                "mean": 91.242,
+                "median": 95.0
+            }
+        ],
+        "access_to_tutoring": [
+            {
+                "access_to_tutoring": "No",
+                "count": 28028,
+                "mean": 87.769,
+                "median": 92.0
+            },
+            {
+                "access_to_tutoring": "Yes",
+                "count": 27972,
+                "mean": 90.551,
+                "median": 95.0
+            }
+        ]
+    }
+}
